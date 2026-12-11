@@ -1,0 +1,82 @@
+Step 3
+* main
+* 88ae7f0 max reminders
+| * 04f91f0 forgot the water
+|/  
+* 4dacdec weekend stuff
+| * 62d5e4e more eggs
+|/  
+* ec47398 Initial List
+* 21c0907 Update README.md
+* ad4f408 Initial commit
+
+Step 5
+* 88ae7f0 max reminders
+| * 04f91f0 forgot the water
+|/  
+* 4dacdec weekend stuff
+| * 62d5e4e more eggs
+|/  
+* ec47398 Initial List
+* 21c0907 Update README.md
+* ad4f408 Initial commit
+
+Step 3
+* main
+  max_request
+  weekend
+* 88ae7f0 max reminders
+| * 04f91f0 forgot the water
+|/  
+* 4dacdec weekend stuff
+| * 62d5e4e more eggs
+|/  
+* ec47398 Initial List
+* 21c0907 Update README.md
+* ad4f408 Initial commit
+
+Step 4
+Plan: Merge weekend into main first, then merge max_request into main.
+Predictions: Neither merge can be a simple fast-forward because main has a newer commit ('more eggs') after the common ancestor ('Initial List'). If the branches modified separate files (or different lines), Git will auto-merge via a 3-way merge commit; if both modified the same lines of list.txt, a merge conflict will occur and require manual resolution.
+
+Step 5
+*   09d11d3 Merge branch 'max_request'
+|\  
+| * 88ae7f0 max reminders
+* |   140097a Merge branch 'weekend'
+|\ \  
+| * | 04f91f0 forgot the water
+| |/  
+| * 4dacdec weekend stuff
+* | 62d5e4e more eggs
+|/  
+* ec47398 Initial List
+* 21c0907 Update README.md
+* ad4f408 Initial commit
+
+Step 6
+My predictions from Step 4 were accurate: both branches merged cleanly via 3-way merge commits without manual conflicts because each branch modified separate files rather than overlapping lines in list.txt.
+
+Step 7
+- Bread
+- Milk
+- Eggs (2 cartons)
+- Soya Sauce
+
+Step 8
+* main
+  max_request
+  weekend
+*   09d11d3 Merge branch 'max_request'
+|\  
+| * 88ae7f0 max reminders
+* |   140097a Merge branch 'weekend'
+|\ \  
+| * | 04f91f0 forgot the water
+| |/  
+| * 4dacdec weekend stuff
+* | 62d5e4e more eggs
+|/  
+* ec47398 Initial List
+* 21c0907 Update README.md
+* ad4f408 Initial commit
