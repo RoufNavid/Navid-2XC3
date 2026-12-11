@@ -1,0 +1,41 @@
+Step 1
+60573b0 Add file2.txt
+f17457e Add file1.txt
+
+Step 2
+60573b0 Add file2.txt
+f17457e Add file1.txt
+* leading_edge
+  main
+  remotes/origin/main
+
+Step 3
+* d025d17 Update file2.txt
+* 9127613 Add file3.txt
+* 60573b0 Add file2.txt
+* f17457e Add file1.txt
+* leading_edge d025d17 [origin/leading_edge] Update file2.txt
+  main         60573b0 [origin/main] Add file2.txt
+
+Step 4
+Yes, it is possible to automatically merge leading_edge into main because main has not had any new conflicting commits since leading_edge branched off, allowing Git to perform a fast-forward merge.
+60573b0 Add file2.txt
+f17457e Add file1.txt
+  leading_edge
+* main
+  remotes/origin/leading_edge
+  remotes/origin/main
+Updating 60573b0..d025d17
+Fast-forward
+ file2.txt | 1 +
+ file3.txt | 1 +
+ 2 files changed, 2 insertions(+)
+ create mode 100644 file3.txt
+
+Step 5
+d025d17 Update file2.txt
+9127613 Add file3.txt
+60573b0 Add file2.txt
+f17457e Add file1.txt
+* main
+  remotes/origin/main
