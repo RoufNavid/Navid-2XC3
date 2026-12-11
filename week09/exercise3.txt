@@ -1,0 +1,56 @@
+Step 3
+* main
+* 4ca7ada max additions
+| * 46e3b55 burger stuff
+|/  
+* 4849197 Extra stuff for weekend
+| * 52e6a68 fixed milk
+| * afaff94 A few more things
+|/  
+* b35d65a first items
+* d97b154 Update README.md
+* 024be46 Initial commit
+
+Step 4
+Plan: Merge <branch1> into main first, then merge <branch2> into main.
+Predictions: Because main and the branches have diverged on list.txt since their common ancestor, merging branches that edit the same or adjacent lines of list.txt will cause merge conflicts requiring manual editing, whereas non-overlapping changes or separate edits can merge cleanly once conflicts are resolved.
+
+Step 4
+Plan: Merge <branch1> into main first, then merge <branch2> into main.
+Predictions: Because main and the branches have diverged on list.txt since their common ancestor, merging branches that edit the same or adjacent lines of list.txt will cause merge conflicts requiring manual editing, whereas non-overlapping changes or separate edits can merge cleanly once conflicts are resolved.
+
+Step 5
+* 4ca7ada max additions
+| * 46e3b55 burger stuff
+|/  
+* 4849197 Extra stuff for weekend
+| * 52e6a68 fixed milk
+| * afaff94 A few more things
+|/  
+* b35d65a first items
+* d97b154 Update README.md
+* 024be46 Initial commit
+
+Step 6
+My predictions from Step 4 were accurate: merging branches that modified list.txt after diverging produced merge conflicts that needed manual cleanup to keep list.txt consistent and consolidate similar items.
+
+Step 7
+- Eggs
+- Bread
+- Ground Beef (1 pound)
+- Milk (1%)
+- Kleenex
+- Dog Waste Bags
+
+Step 8
+* main
+* 4ca7ada max additions
+| * 46e3b55 burger stuff
+|/  
+* 4849197 Extra stuff for weekend
+| * 52e6a68 fixed milk
+| * afaff94 A few more things
+|/  
+* b35d65a first items
+* d97b154 Update README.md
+* 024be46 Initial commit
